@@ -1,19 +1,25 @@
-# About Me:
-Front-End Software Engineer specialized in Vue.js and TypeScript, focused on building scalable, high-performance, and reliable web applications.
+# About Me
 
-I work on complex ERP/CRM systems, developing enterprise dashboards, financial modules, and permission-based multi-tenant features. My experience includes REST and GraphQL integrations, SSR environments, hydration consistency, and scalable component architecture using Vue 3 and modern tooling.
+Software Engineer with experience in full-stack development, specializing in Vue.js, TypeScript, Java, and Spring Boot.
 
-I have hands-on experience refactoring legacy systems, including migrating Blade-based interfaces to modern Vue architectures, improving maintainability, performance, and long-term scalability.
+I build scalable, reliable, and maintainable software solutions, with professional experience in enterprise systems, ERP/CRM platforms, and cybersecurity products.
 
-I prioritize software quality and reliability through structured testing strategies and validation patterns, working with:
-- TanStack Query for server-state management
-- Zod and Vee-Validate for type-safe form validation
-- Unit and component testing with Vitest
-- End-to-End testing with Cypress and Playwright
+My experience includes developing modern web applications, building and integrating APIs, modernizing legacy systems, and implementing complex business logic.
 
-I value clean architecture, strong typing, predictable state flows, and sustainable code evolution. Beyond implementation, I think in terms of product impact, business logic, and long-term technical growth.
+### Technical Expertise
 
-Always evolving. Always building.
+- **Frontend:** Vue.js, Nuxt, TypeScript, JavaScript
+- **Backend:** Java, Spring Boot, C++, PHP
+- **Databases:** PostgreSQL, MySQL, MariaDB
+- **Architecture:** REST APIs, SSR, component-based architecture
+- **Testing:** Vitest, Cypress, Playwright
+- **Tools & Infrastructure:** Git, Docker, Linux
+
+I value clean code, software architecture, performance, security, and maintainability. My approach goes beyond implementation, focusing on understanding business requirements and delivering solutions that create meaningful impact.
+
+I'm continuously expanding my expertise in software engineering, backend development, and system design.
+
+Always learning. Always building.
 
 ###
 
